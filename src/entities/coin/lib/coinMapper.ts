@@ -29,7 +29,7 @@ export function mapRestTickerToCoin(dto: BinanceTicker24hrDTO): CoinEntity {
     low24h: parseFloat(dto.lowPrice),
     volume24h: parseFloat(dto.volume),
     lastDirection: 'neutral',
-    updatedAt: Date.now(),
+    updatedAt: dto.closeTime ?? 0,
   };
 }
 

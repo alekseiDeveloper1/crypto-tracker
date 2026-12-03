@@ -5,6 +5,7 @@ export interface BinanceTicker24hrDTO {
   highPrice: string;
   lowPrice: string;
   volume: string;
+  closeTime?: number;
 }
 
 export interface BinanceMiniTickerWSDTO {

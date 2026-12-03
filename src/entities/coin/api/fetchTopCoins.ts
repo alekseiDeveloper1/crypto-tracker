@@ -20,7 +20,10 @@ const TOP_SYMBOLS = [
 ];
 
 export async function fetchTopCoins(): Promise<CoinEntity[]> {
-  const response = await fetch('https://api.binance.com/api/v3/ticker/24hr', {
+  const url = `https://api.binance.com/api/v3/ticker/24hr?symbols=${encodeURIComponent(
+    JSON.stringify(TOP_SYMBOLS)
+  )}`;
+  const response = await fetch(url, {
     next: { revalidate: 30 },
   });
 

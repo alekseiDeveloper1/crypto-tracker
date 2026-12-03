@@ -11,6 +11,7 @@ describe('coinMapper', () => {
         highPrice: '66000.00',
         lowPrice: '64100.00',
         volume: '12345.67',
+        closeTime: 1620000000000,
       };
 
       const coin = mapRestTickerToCoin(dto);
@@ -25,7 +26,7 @@ describe('coinMapper', () => {
         low24h: 64100.00,
         volume24h: 12345.67,
         lastDirection: 'neutral',
-        updatedAt: expect.any(Number),
+        updatedAt: 1620000000000,
       });
     });
   });

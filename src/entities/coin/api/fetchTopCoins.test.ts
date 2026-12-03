@@ -25,8 +25,28 @@ describe('fetchTopCoins', () => {
 
     const coins = await fetchTopCoins();
 
+    const expectedUrl = `https://api.binance.com/api/v3/ticker/24hr?symbols=${encodeURIComponent(
+      JSON.stringify([
+        'BTCUSDT',
+        'ETHUSDT',
+        'SOLUSDT',
+        'BNBUSDT',
+        'XRPUSDT',
+        'ADAUSDT',
+        'DOGEUSDT',
+        'AVAXUSDT',
+        'DOTUSDT',
+        'LINKUSDT',
+        'MATICUSDT',
+        'TRXUSDT',
+        'UNIUSDT',
+        'LTCUSDT',
+        'ATOMUSDT',
+      ])
+    )}`;
+
     expect(global.fetch).toHaveBeenCalledWith(
-      'https://api.binance.com/api/v3/ticker/24hr',
+      expectedUrl,
       { next: { revalidate: 30 } }
     );
 
