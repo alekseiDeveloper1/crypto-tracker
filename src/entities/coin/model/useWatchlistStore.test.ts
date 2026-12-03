@@ -11,7 +11,7 @@ describe('useWatchlistStore', () => {
   });
 
   it('should toggle favorite (add and remove)', () => {
-    const { toggleFavorite, isFavorite } = useWatchlistStore.getState();
+    const { isFavorite } = useWatchlistStore.getState();
 
     expect(isFavorite('BTCUSDT')).toBe(false);
 

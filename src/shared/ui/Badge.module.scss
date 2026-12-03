@@ -1,0 +1,57 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  &.default {
+    background-color: #374151;
+    color: #f3f4f6;
+  }
+
+  &.connected {
+    background-color: #065f46;
+    color: #d1fae5;
+  }
+
+  &.connecting, &.reconnecting {
+    background-color: #92400e;
+    color: #fef3c7;
+  }
+
+  &.disconnected {
+    background-color: #991b1b;
+    color: #fee2e2;
+  }
+
+  &.up {
+    background-color: rgba(6, 95, 70, 0.2);
+    color: #34d399;
+    animation: flashUp 0.6s ease-out;
+  }
+
+  &.down {
+    background-color: rgba(153, 27, 27, 0.2);
+    color: #f87171;
+    animation: flashDown 0.6s ease-out;
+  }
+
+  &.neutral {
+    background-color: transparent;
+    color: inherit;
+  }
+}
+
+@keyframes flashUp {
+  0% { background-color: #059669; color: #fff; }
+  100% { background-color: rgba(6, 95, 70, 0.2); color: #34d399; }
+}
+
+@keyframes flashDown {
+  0% { background-color: #dc2626; color: #fff; }
+  100% { background-color: rgba(153, 27, 27, 0.2); color: #f87171; }
+}

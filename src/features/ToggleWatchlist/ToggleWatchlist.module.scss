@@ -1,0 +1,19 @@
+.starBtn {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: #6b7280;
+  transition: transform 0.2s, color 0.2s;
+  padding: 0.25rem;
+  line-height: 1;
+
+  &:hover {
+    transform: scale(1.15);
+    color: #fbbf24;
+  }
+
+  &.active {
+    color: #fbbf24;
+  }
+}
