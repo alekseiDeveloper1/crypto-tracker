@@ -25,7 +25,7 @@ describe('fetchTopCoins', () => {
 
     const coins = await fetchTopCoins();
 
-    const expectedUrl = `https://api.binance.com/api/v3/ticker/24hr?symbols=${encodeURIComponent(
+    const expectedUrl = `https://data-api.binance.vision/api/v3/ticker/24hr?symbols=${encodeURIComponent(
       JSON.stringify([
         'BTCUSDT',
         'ETHUSDT',

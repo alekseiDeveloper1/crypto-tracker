@@ -20,7 +20,7 @@ const TOP_SYMBOLS = [
 ];
 
 export async function fetchTopCoins(): Promise<CoinEntity[]> {
-  const url = `https://api.binance.com/api/v3/ticker/24hr?symbols=${encodeURIComponent(
+  const url = `https://data-api.binance.vision/api/v3/ticker/24hr?symbols=${encodeURIComponent(
     JSON.stringify(TOP_SYMBOLS)
   )}`;
   const response = await fetch(url, {
@@ -28,7 +28,9 @@ export async function fetchTopCoins(): Promise<CoinEntity[]> {
   });
 
   if (!response.ok) {
-    throw new Error(`Failed to fetch top coins: ${response.status} ${response.statusText}`);
+    throw new Error(
+      `Failed to fetch top coins: ${response.status} ${response.statusText}`
+    );
   }
 
   const data: BinanceTicker24hrDTO[] = await response.json();
