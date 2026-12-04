@@ -1,0 +1,86 @@
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.75rem;
+  padding: 2.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+
+  .cardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+
+    .titleWrapper {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      .quote {
+        font-size: 1.25rem;
+        color: #94a3b8;
+      }
+    }
+  }
+
+  .priceSection {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #334155;
+
+    .price {
+      font-size: 3rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .change {
+      font-size: 1rem;
+      font-weight: 600;
+
+      &.positive {
+        color: #34d399;
+      }
+
+      &.negative {
+        color: #f87171;
+      }
+    }
+  }
+
+  .statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+
+    .statItem {
+      background-color: #0f172a;
+      padding: 1.25rem;
+      border-radius: 0.5rem;
+      border: 1px solid #334155;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+
+      .statLabel {
+        font-size: 0.875rem;
+        color: #94a3b8;
+      }
+
+      .statValue {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: #f8fafc;
+        font-variant-numeric: tabular-nums;
+      }
+    }
+  }
+}
