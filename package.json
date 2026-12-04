@@ -16,6 +16,7 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -39,7 +40,7 @@
     "jest-websocket-mock": "^2.5.0",
     "prettier": "^3.10.1",
     "sass": "^1.108.2",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "^4.3.5",
     "ts-node": "^10.9.2",
     "typescript": "^5"
   }
